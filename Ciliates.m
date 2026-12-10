@@ -1,97 +1,97 @@
 
-addpath 'E:/Ciliates\dataset\1\invert\';
-C1 = load("E:/Ciliates\dataset\1\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\2\invert\';
-C2 = load('E:/Ciliates\dataset\2\invert\vectordata.mat');
-addpath 'E:/Ciliates\dataset\3\invert\';
-C3 = load("E:/Ciliates\dataset\3\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\4\invert\';
-C4 = load("E:/Ciliates\dataset\4\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\5\invert\';
-C5 = load("E:/Ciliates\dataset\5\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\6\invert\';
-C6 = load("E:/Ciliates\dataset\6\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\7\invert\';
-C7 = load("E:/Ciliates\dataset\7\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\8\invert\';
-C8 = load("E:/Ciliates\dataset\8\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\9\invert\';
-C9 = load("E:/Ciliates\dataset\9\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\10\invert\';
-C10 = load('E:/Ciliates\dataset\10\invert\vectordata.mat');
-addpath 'E:/Ciliates\dataset\11\invert\';
-C11 = load("E:/Ciliates\dataset\11\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\12\invert\';
-C12 = load("E:/Ciliates\dataset\12\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\13\invert\';
-C13 = load("E:/Ciliates\dataset\13\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\14\invert\';
-C14 = load("E:/Ciliates\dataset\14\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\15\invert\';
-C15 = load("E:/Ciliates\dataset\15\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\16\invert\';
-C16 = load("E:/Ciliates\dataset\16\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\17\invert\';
-C17 = load("E:/Ciliates\dataset\17\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\18\invert\';
-C18 = load("E:/Ciliates\dataset\18\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\19\invert\';
-C19 = load("E:/Ciliates\dataset\19\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\1\invert\';
+C1 = load("D:/Ciliates\dataset\1\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\2\invert\';
+C2 = load('D:/Ciliates\dataset\2\invert\vectordata.mat');
+addpath 'D:/Ciliates\dataset\3\invert\';
+C3 = load("D:/Ciliates\dataset\3\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\4\invert\';
+C4 = load("D:/Ciliates\dataset\4\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\5\invert\';
+C5 = load("D:/Ciliates\dataset\5\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\6\invert\';
+C6 = load("D:/Ciliates\dataset\6\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\7\invert\';
+C7 = load("D:/Ciliates\dataset\7\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\8\invert\';
+C8 = load("D:/Ciliates\dataset\8\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\9\invert\';
+C9 = load("D:/Ciliates\dataset\9\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\10\invert\';
+C10 = load('D:/Ciliates\dataset\10\invert\vectordata.mat');
+addpath 'D:/Ciliates\dataset\11\invert\';
+C11 = load("D:/Ciliates\dataset\11\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\12\invert\';
+C12 = load("D:/Ciliates\dataset\12\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\13\invert\';
+C13 = load("D:/Ciliates\dataset\13\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\14\invert\';
+C14 = load("D:/Ciliates\dataset\14\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\15\invert\';
+C15 = load("D:/Ciliates\dataset\15\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\16\invert\';
+C16 = load("D:/Ciliates\dataset\16\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\17\invert\';
+C17 = load("D:/Ciliates\dataset\17\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\18\invert\';
+C18 = load("D:/Ciliates\dataset\18\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\19\invert\';
+C19 = load("D:/Ciliates\dataset\19\invert\vectordata.mat");
 
 
-addpath 'E:/Ciliates\dataset\21\invert\';
-C21 = load("E:/Ciliates\dataset\21\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\22\invert\';
-C22 = load("E:/Ciliates\dataset\22\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\23\invert\';
-C23 = load("E:/Ciliates\dataset\23\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\24\invert\';
-C24 = load("E:/Ciliates\dataset\24\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\25\invert\';
-C25 = load("E:/Ciliates\dataset\25\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\26\invert\';
-C26 = load("E:/Ciliates\dataset\26\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\27\invert\';
-C27 = load("E:/Ciliates\dataset\27\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\28\invert\';
-C28 = load("E:/Ciliates\dataset\28\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\21\invert\';
+C21 = load("D:/Ciliates\dataset\21\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\22\invert\';
+C22 = load("D:/Ciliates\dataset\22\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\23\invert\';
+C23 = load("D:/Ciliates\dataset\23\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\24\invert\';
+C24 = load("D:/Ciliates\dataset\24\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\25\invert\';
+C25 = load("D:/Ciliates\dataset\25\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\26\invert\';
+C26 = load("D:/Ciliates\dataset\26\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\27\invert\';
+C27 = load("D:/Ciliates\dataset\27\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\28\invert\';
+C28 = load("D:/Ciliates\dataset\28\invert\vectordata.mat");
 
-addpath 'E:/Ciliates\dataset\30\invert\';
-C30 = load("E:/Ciliates\dataset\30\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\31\invert\';
-C31 = load("E:/Ciliates\dataset\31\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\32\invert\';
-C32 = load("E:/Ciliates\dataset\32\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\30\invert\';
+C30 = load("D:/Ciliates\dataset\30\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\31\invert\';
+C31 = load("D:/Ciliates\dataset\31\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\32\invert\';
+C32 = load("D:/Ciliates\dataset\32\invert\vectordata.mat");
 
-addpath 'E:/Ciliates\dataset\34\invert\';
-C34 = load("E:/Ciliates\dataset\34\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\34\invert\';
+C34 = load("D:/Ciliates\dataset\34\invert\vectordata.mat");
 
-addpath 'E:/Ciliates\dataset\36\invert\';
-C36 = load("E:/Ciliates\dataset\36\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\37\invert\';
-C37 = load("E:/Ciliates\dataset\37\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\38\invert\';
-C38 = load("E:/Ciliates\dataset\38\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\39\invert\';
-C39 = load("E:/Ciliates\dataset\39\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\40\invert\';
-C40 = load("E:/Ciliates\dataset\40\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\36\invert\';
+C36 = load("D:/Ciliates\dataset\36\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\37\invert\';
+C37 = load("D:/Ciliates\dataset\37\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\38\invert\';
+C38 = load("D:/Ciliates\dataset\38\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\39\invert\';
+C39 = load("D:/Ciliates\dataset\39\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\40\invert\';
+C40 = load("D:/Ciliates\dataset\40\invert\vectordata.mat");
 
-addpath 'E:/Ciliates\dataset\41\invert\';
-C41 = load("E:/Ciliates\dataset\41\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\42\invert\';
-C42 = load("E:/Ciliates\dataset\42\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\43\invert\';
-C43 = load("E:/Ciliates\dataset\43\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\44\invert\';
-C44 = load("E:/Ciliates\dataset\44\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\45\invert\';
-C45 = load("E:/Ciliates\dataset\45\invert\vectordata.mat");
-addpath 'E:/Ciliates\dataset\46\invert\';
-C46 = load("E:/Ciliates\dataset\46\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\41\invert\';
+C41 = load("D:/Ciliates\dataset\41\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\42\invert\';
+C42 = load("D:/Ciliates\dataset\42\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\43\invert\';
+C43 = load("D:/Ciliates\dataset\43\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\44\invert\';
+C44 = load("D:/Ciliates\dataset\44\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\45\invert\';
+C45 = load("D:/Ciliates\dataset\45\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\46\invert\';
+C46 = load("D:/Ciliates\dataset\46\invert\vectordata.mat");
 
-addpath 'E:/Ciliates\dataset\48\invert\';
-C48 = load("E:/Ciliates\dataset\48\invert\vectordata.mat");
+addpath 'D:/Ciliates\dataset\48\invert\';
+C48 = load("D:/Ciliates\dataset\48\invert\vectordata.mat");
 
 
 
@@ -215,59 +215,59 @@ C48 = addLarvaeID(C48, LarvaeID48);
 
 %% add flow pattern and imageid path
 
-ImageFilePathID1 = 'E:/Ciliates/dataset/1/B.F3 frames/001.jpg';
-ImageFilePathID2 = 'E:/Ciliates/dataset/2/B.F3 frames/001.jpg';
-ImageFilePathID3 = 'E:/Ciliates/dataset/3/B.F3 frames/001.jpg';
-ImageFilePathID4 = 'E:/Ciliates/dataset/4/B.F3 frames/001.jpg';
-ImageFilePathID5 = 'E:/Ciliates/dataset/5/B.F3 frames/001.jpg';
-ImageFilePathID6 = 'E:/Ciliates/dataset/6/B.F3 frames/001.jpg';
-ImageFilePathID7 = 'E:/Ciliates/dataset/7/B.F3 frames/001.jpg';
-ImageFilePathID8 = 'E:/Ciliates/dataset/8/B.F3 frames/001.jpg';
-ImageFilePathID9 = 'E:/Ciliates/dataset/9/B.F3 frames/001.jpg';
-ImageFilePathID10 = 'E:/Ciliates/dataset/10/B.F3 frames/001.jpg';
-ImageFilePathID11 = 'E:/Ciliates/dataset/11/B.F3 frames/001.jpg';
-ImageFilePathID12 = 'E:/Ciliates/dataset/12/B.F3 frames/001.jpg';
-ImageFilePathID13 = 'E:/Ciliates/dataset/13/B.F3 frames/001.jpg';
-ImageFilePathID14 = 'E:/Ciliates/dataset/14/B.F3 frames/001.jpg';
-ImageFilePathID15 = 'E:/Ciliates/dataset/15/B.F3 frames/001.jpg';
-ImageFilePathID16 = 'E:/Ciliates/dataset/16/B.F3 frames/001.jpg';
-ImageFilePathID17 = 'E:/Ciliates/dataset/17/B.F3 frames/001.jpg';
-ImageFilePathID18 = 'E:/Ciliates/dataset/18/B.F3 frames/001.jpg';
-ImageFilePathID19 = 'E:/Ciliates/dataset/19/B.F3 frames/001.jpg';
-ImageFilePathID20 = 'E:/Ciliates/dataset/20/B.F3 frames/001.jpg';
+ImageFilePathID1 = 'D:/Ciliates/dataset/1/B.F3 frames/001.jpg';
+ImageFilePathID2 = 'D:/Ciliates/dataset/2/B.F3 frames/001.jpg';
+ImageFilePathID3 = 'D:/Ciliates/dataset/3/B.F3 frames/001.jpg';
+ImageFilePathID4 = 'D:/Ciliates/dataset/4/B.F3 frames/001.jpg';
+ImageFilePathID5 = 'D:/Ciliates/dataset/5/B.F3 frames/001.jpg';
+ImageFilePathID6 = 'D:/Ciliates/dataset/6/B.F3 frames/001.jpg';
+ImageFilePathID7 = 'D:/Ciliates/dataset/7/B.F3 frames/001.jpg';
+ImageFilePathID8 = 'D:/Ciliates/dataset/8/B.F3 frames/001.jpg';
+ImageFilePathID9 = 'D:/Ciliates/dataset/9/B.F3 frames/001.jpg';
+ImageFilePathID10 = 'D:/Ciliates/dataset/10/B.F3 frames/001.jpg';
+ImageFilePathID11 = 'D:/Ciliates/dataset/11/B.F3 frames/001.jpg';
+ImageFilePathID12 = 'D:/Ciliates/dataset/12/B.F3 frames/001.jpg';
+ImageFilePathID13 = 'D:/Ciliates/dataset/13/B.F3 frames/001.jpg';
+ImageFilePathID14 = 'D:/Ciliates/dataset/14/B.F3 frames/001.jpg';
+ImageFilePathID15 = 'D:/Ciliates/dataset/15/B.F3 frames/001.jpg';
+ImageFilePathID16 = 'D:/Ciliates/dataset/16/B.F3 frames/001.jpg';
+ImageFilePathID17 = 'D:/Ciliates/dataset/17/B.F3 frames/001.jpg';
+ImageFilePathID18 = 'D:/Ciliates/dataset/18/B.F3 frames/001.jpg';
+ImageFilePathID19 = 'D:/Ciliates/dataset/19/B.F3 frames/001.jpg';
+ImageFilePathID20 = 'D:/Ciliates/dataset/20/B.F3 frames/001.jpg';
 
 
-ImageFilePathID21 = 'E:/Ciliates/dataset/21/B.F3 frames/001.jpg';
-ImageFilePathID22 = 'E:/Ciliates/dataset/22/B.F3 frames/001.jpg';
-ImageFilePathID23 = 'E:/Ciliates/dataset/23/B.F3 frames/001.jpg';
-ImageFilePathID24 = 'E:/Ciliates/dataset/24/B.F3 frames/001.jpg';
-ImageFilePathID25 = 'E:/Ciliates/dataset/25/B.F3 frames/001.jpg';
-ImageFilePathID26 = 'E:/Ciliates/dataset/26/B.F3 frames/001.jpg';
-ImageFilePathID27 = 'E:/Ciliates/dataset/27/B.F3 frames/001.jpg';
-ImageFilePathID28 = 'E:/Ciliates/dataset/28/B.F3 frames/001.jpg';
-ImageFilePathID29 = 'E:/Ciliates/dataset/29/B.F3 frames/001.jpg';
-ImageFilePathID30 = 'E:/Ciliates/dataset/30/B.F3 frames/001.jpg';
-ImageFilePathID31 = 'E:/Ciliates/dataset/31/B.F3 frames/001.jpg';
-ImageFilePathID32 = 'E:/Ciliates/dataset/32/B.F3 frames/001.jpg';
-ImageFilePathID33 = 'E:/Ciliates/dataset/33/B.F3 frames/001.jpg';
-ImageFilePathID34 = 'E:/Ciliates/dataset/34/B.F3 frames/001.jpg';
-ImageFilePathID35 = 'E:/Ciliates/dataset/35/B.F3 frames/001.jpg';
-ImageFilePathID36 = 'E:/Ciliates/dataset/36/B.F3 frames/001.jpg';
-ImageFilePathID37 = 'E:/Ciliates/dataset/37/B.F3 frames/001.jpg';
-ImageFilePathID38 = 'E:/Ciliates/dataset/38/B.F3 frames/001.jpg';
-ImageFilePathID39 = 'E:/Ciliates/dataset/39/B.F3 frames/001.jpg';
-ImageFilePathID40 = 'E:/Ciliates/dataset/40/B.F3 frames/001.jpg';
+ImageFilePathID21 = 'D:/Ciliates/dataset/21/B.F3 frames/001.jpg';
+ImageFilePathID22 = 'D:/Ciliates/dataset/22/B.F3 frames/001.jpg';
+ImageFilePathID23 = 'D:/Ciliates/dataset/23/B.F3 frames/001.jpg';
+ImageFilePathID24 = 'D:/Ciliates/dataset/24/B.F3 frames/001.jpg';
+ImageFilePathID25 = 'D:/Ciliates/dataset/25/B.F3 frames/001.jpg';
+ImageFilePathID26 = 'D:/Ciliates/dataset/26/B.F3 frames/001.jpg';
+ImageFilePathID27 = 'D:/Ciliates/dataset/27/B.F3 frames/001.jpg';
+ImageFilePathID28 = 'D:/Ciliates/dataset/28/B.F3 frames/001.jpg';
+ImageFilePathID29 = 'D:/Ciliates/dataset/29/B.F3 frames/001.jpg';
+ImageFilePathID30 = 'D:/Ciliates/dataset/30/B.F3 frames/001.jpg';
+ImageFilePathID31 = 'D:/Ciliates/dataset/31/B.F3 frames/001.jpg';
+ImageFilePathID32 = 'D:/Ciliates/dataset/32/B.F3 frames/001.jpg';
+ImageFilePathID33 = 'D:/Ciliates/dataset/33/B.F3 frames/001.jpg';
+ImageFilePathID34 = 'D:/Ciliates/dataset/34/B.F3 frames/001.jpg';
+ImageFilePathID35 = 'D:/Ciliates/dataset/35/B.F3 frames/001.jpg';
+ImageFilePathID36 = 'D:/Ciliates/dataset/36/B.F3 frames/001.jpg';
+ImageFilePathID37 = 'D:/Ciliates/dataset/37/B.F3 frames/001.jpg';
+ImageFilePathID38 = 'D:/Ciliates/dataset/38/B.F3 frames/001.jpg';
+ImageFilePathID39 = 'D:/Ciliates/dataset/39/B.F3 frames/001.jpg';
+ImageFilePathID40 = 'D:/Ciliates/dataset/40/B.F3 frames/001.jpg';
 
-ImageFilePathID41 = 'E:/Ciliates/dataset/41/B.F3 frames/001.jpg';
-ImageFilePathID42 = 'E:/Ciliates/dataset/42/B.F3 frames/001.jpg';
-ImageFilePathID43 = 'E:/Ciliates/dataset/43/B.F3 frames/001.jpg';
-ImageFilePathID44 = 'E:/Ciliates/dataset/44/B.F3 frames/001.jpg';
-ImageFilePathID45 = 'E:/Ciliates/dataset/45/B.F3 frames/001.jpg';
-ImageFilePathID46 = 'E:/Ciliates/dataset/46/B.F3 frames/001.jpg';
-ImageFilePathID47 = 'E:/Ciliates/dataset/47/B.F3 frames/001.jpg';
-ImageFilePathID48 = 'E:/Ciliates/dataset/48/B.F3 frames/001.jpg';
-ImageFilePathID49 = 'E:/Ciliates/dataset/49/B.F3 frames/001.jpg';
-ImageFilePathID50 = 'E:/Ciliates/dataset/50/B.F3 frames/001.jpg';
+ImageFilePathID41 = 'D:/Ciliates/dataset/41/B.F3 frames/001.jpg';
+ImageFilePathID42 = 'D:/Ciliates/dataset/42/B.F3 frames/001.jpg';
+ImageFilePathID43 = 'D:/Ciliates/dataset/43/B.F3 frames/001.jpg';
+ImageFilePathID44 = 'D:/Ciliates/dataset/44/B.F3 frames/001.jpg';
+ImageFilePathID45 = 'D:/Ciliates/dataset/45/B.F3 frames/001.jpg';
+ImageFilePathID46 = 'D:/Ciliates/dataset/46/B.F3 frames/001.jpg';
+ImageFilePathID47 = 'D:/Ciliates/dataset/47/B.F3 frames/001.jpg';
+ImageFilePathID48 = 'D:/Ciliates/dataset/48/B.F3 frames/001.jpg';
+ImageFilePathID49 = 'D:/Ciliates/dataset/49/B.F3 frames/001.jpg';
+ImageFilePathID50 = 'D:/Ciliates/dataset/50/B.F3 frames/001.jpg';
 
 BehaviorID1 = 'Swimming'
 BehaviorID2 = 'Spinning'
@@ -440,7 +440,7 @@ for i = 1:length(All)
 
 
     % Call the IDvortex function and get the outputs
-    [vortex, info] = IDvortex(x, y, Vx, Vy);
+    [vortex, info] = IDvortex_C(x, y, Vx, Vy);
 
     % Check if NaN values are present in any of the vortex properties
     if any(isnan(info.x)) || any(isnan(info.y)) || any(isnan(info.area))
@@ -2091,7 +2091,8 @@ fprintf('Cross-validated accuracy: %.2f%%\n', accuracy * 100);
 disp('Confusion Matrix:'); disp(C);
 disp('Class order:');      disp(order);
 
-
+%%
+final_tree = tree_model.Trained{3};
 
 
 %%
@@ -2157,7 +2158,7 @@ combined_data_scaled(std_data == 0) = 0;  % Set the standardized value to zero f
 
 %%
 % --- Predict labels for new data ---
-new_predicted_labels = predict(tree_model, combined_data_scaled');
+new_predicted_labels = predict(final_tree, combined_data_zeros');
 
 % --- Sort by predicted label ---
 [sorted_labels, sort_idx] = sort(categorical(new_predicted_labels));
